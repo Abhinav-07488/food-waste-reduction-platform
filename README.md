@@ -19,10 +19,8 @@ Open <http://127.0.0.1:5000>.
 
 ## Deploy on Render
 
-1. Push this project to a GitHub repository.
-2. In Render, create a **Web Service** and connect the repository.
-3. Set the build command to `pip install -r requirements.txt`.
-4. Set the start command to `gunicorn app:app`.
-5. Deploy the service; Render will provide its public URL.
+1. In Render, select **New + > Blueprint**.
+2. Connect the `food-waste-reduction-platform` GitHub repository.
+3. Render reads `render.yaml` and creates the web service. After deployment, use the public URL shown on the service page.
 
 The app uses SQLite. The included local database is excluded from Git, so a deployment creates a fresh database. SQLite data on a free hosting instance may be lost when that instance is replaced or restarted; use persistent storage or a managed database if donation records must be retained.
