@@ -2,6 +2,12 @@
 
 A Flask application for predicting food surplus, recording donations, tracking donation status, and matching donations with NGOs by location.
 
+## Live demo
+
+<https://food-waste-reduction-platform-fdxc.onrender.com>
+
+The free Render service may sleep after inactivity, so the first request can take about 50 seconds to respond.
+
 ## Run locally
 
 ```bash
